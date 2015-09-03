@@ -1,7 +1,3 @@
-How to see listening ports?
-```bash
-netstat -tulpn
-```
 How to setup ngnix?
 ```bash
 sudo gedit /etc/nginx/sites-available/default
