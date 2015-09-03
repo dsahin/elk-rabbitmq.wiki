@@ -1,3 +1,4 @@
+How to Intall?
 ```bash
 sudo -s
 sudo echo "deb http://www.rabbitmq.com/debian testing main" >> /etc/apt/sources.list
@@ -6,3 +7,6 @@ sudo apt-key add rabbitmq-signing-key-public.asc
 sudo apt-get update
 sudo apt-get install rabbitmq-server
 ```
+
+How to enable web interface?
+rabbitmq-plugins enable rabbitmq_management
