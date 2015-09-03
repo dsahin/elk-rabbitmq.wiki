@@ -8,5 +8,12 @@ sudo apt-get update
 sudo apt-get install rabbitmq-server
 ```
 
+How to check rabbitmq status?
+```bash
+rabbitmqctl status
+```
+
 How to enable web interface?
+```bash
 rabbitmq-plugins enable rabbitmq_management
+```
