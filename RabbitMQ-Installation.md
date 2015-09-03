@@ -1,4 +1,8 @@
-How to Intall?
+Reference links:
+[Installing RabbitMQ on Ubuntu 14.04]
+(http://monkeyhacks.com/post/installing-rabbitmq-on-ubuntu-14-04)
+
+How to Install?
 ```bash
 sudo -s
 sudo echo "deb http://www.rabbitmq.com/debian testing main" >> /etc/apt/sources.list
