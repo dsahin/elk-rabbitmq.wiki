@@ -1,6 +1,8 @@
-Reference links:
-[Installing RabbitMQ on Ubuntu 14.04]
-(http://monkeyhacks.com/post/installing-rabbitmq-on-ubuntu-14-04)
+Links
+
+* [Installing on Debian / Ubuntu](https://www.rabbitmq.com/install-debian.html)
+* [Installing RabbitMQ on Ubuntu 14.04](http://monkeyhacks.com/post/installing-rabbitmq-on-ubuntu-14-04)
+
 
 How to Install?
 ```bash
