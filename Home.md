@@ -5,3 +5,8 @@ Links :
 
 
 * [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
+
+* [Docs »
+ Installing Graylog »
+ Docker
+ ](http://docs.graylog.org/en/1.1/pages/installation/docker.html#examples)
