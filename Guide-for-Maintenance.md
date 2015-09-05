@@ -17,7 +17,7 @@ java -jar logstash-1.1.9-monolithic.jar agent -f /etc/logstash/conf.d/ -- test
 [http://koendc.github.io/2013/10/11/logstash-test-configuration.html](http://koendc.github.io/2013/10/11/logstash-test-configuration.html)
 
 
-* How to send test gelf package
+* How to send test gelf-http package
 ```bash
 curl -XPOST http://graylog.example.org:12202/gelf -p0 -d '{"short_message":"Hello there", "host":"example.org", "facility":"test", "_foo":"bar"}'
 ```
