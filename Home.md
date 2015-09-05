@@ -10,3 +10,7 @@ Links :
  Installing Graylog »
  Docker
  ](http://docs.graylog.org/en/1.1/pages/installation/docker.html#examples)
+
+GRAYLOG_USERNAME=root
+
+GRAYLOG_PASSWORD=SeCuRePwD
