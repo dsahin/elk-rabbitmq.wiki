@@ -19,7 +19,7 @@ java -jar logstash-1.1.9-monolithic.jar agent -f /etc/logstash/conf.d/ -- test
 
 * How to send a test gelf-http message
 ```bash
-curl -XPOST http://localhost:12202/gelf -p0 -d '{"short_message":"Hello there", "host":"example.org", "facility":"test", "_foo":"bar"}'
+curl -XPOST http://localhost:12201/gelf -p0 -d '{"short_message":"Hello there", "host":"example.org", "facility":"test", "_foo":"bar"}'
 ```
 
 * How to send a test gel-tcp message
