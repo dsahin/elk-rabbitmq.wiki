@@ -1,15 +1,15 @@
-How to see listening ports?
+* How to see listening ports?
 ```bash
 netstat -tulpn
 netstat -napt | grep -i LISTEN
 ```
 
-How to check elasticsearch?
+* How to check elasticsearch?
 ```bash
 curl http://localhost:9200
 ```
 
-How to check Logstash config file?
+* How to check Logstash config file?
 ```bash
 java -jar logstash-1.1.9-monolithic.jar agent -f /etc/logstash/conf.d/ -- test
 #does not support [folder-config]
