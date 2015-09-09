@@ -38,6 +38,10 @@ How to configure Kibana?
 sudo gedit /opt/kibana/config/kibana.yml
 sudo service kibana4 restart
 ```
+How to create ssl certificates
+```bash
+openssl req -x509 -nodes -newkey rsa:2048 -keyout logstash-forwarder.key -out logstash-forwarder.crt
+```
 
 How to configure Logstash Forwarder?
 ```bash
