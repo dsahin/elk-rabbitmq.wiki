@@ -7,7 +7,7 @@ echo "deb http://packages.elastic.co/elasticsearch/1.7/debian stable main" | sud
 sudo apt-get update && sudo apt-get install elasticsearch
 ```
 
-How to configura Elasticsearch?
+How to configure Elasticsearch?
 ```bash
 sudo gedit /etc/elasticsearch/elasticsearch.yml
 ```
